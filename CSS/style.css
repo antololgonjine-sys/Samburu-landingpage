@@ -1,0 +1,165 @@
+/* ====== GLOBAL STYLES ====== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #fff;
+    color: #333;
+}
+
+/* ====== HEADER ====== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #b30000; /* Samburu red */
+    color: white;
+    padding: 15px 50px;
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+    background: url('../images/samburu-hero.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+.hero-content h2 {
+    font-size: 2.5em;
+}
+.hero-content p {
+    font-size: 1.2em;
+    margin-top: 10px;
+}
+.buttons {
+    margin-top: 25px;
+}
+.btn-primary, .btn-secondary {
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin: 5px;
+}
+.btn-primary {
+    background-color: #0056b3; /* Blue accent */
+    color: white;
+}
+.btn-secondary {
+    background-color: white;
+    color: #b30000;
+}
+
+/* ====== LEADERSHIP SECTION ====== */
+.leadership {
+    text-align: center;
+    padding: 60px 40px;
+    background-color: #f9f9f9;
+}
+.leaders {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.leader-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.leader-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* ====== SERVICES SECTION ====== */
+.services {
+    background-color: #fff;
+    padding: 60px 40px;
+    text-align: center;
+}
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+.card {
+    background-color: #e6e6e6;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* ====== PROJECTS SECTION ====== */
+.projects {
+    padding: 60px 40px;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+.project-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+.project {
+    background-color: white;
+    border-left: 6px solid #b30000;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background-color: #1a1a1a;
+    color: yellowgreen;
+    padding: 40px 20px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.footer-content h3 {
+    color: #00aaff;
+}
+.socials a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 5px 0;
+}
+.socials a:hover {
+    color: #00aaff;
+}
+.map img {
+    width: 200px;
+    border-radius: 8px;
+}
+copyright {
+    text-align: center;
+}
